@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 40px;
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.search-box {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 15px;
+  font-size: 18px;
+}
+
+button {
+  padding: 15px 25px;
+  background: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+iframe {
+  border: none;
+  border-radius: 20px;
+  margin-top: 20px;
+}
